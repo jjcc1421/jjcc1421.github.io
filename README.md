@@ -1,1 +1,1 @@
-Privacy policy for Figs: The gravity puzzle game (Android), served at https://jjcc1421.github.io/figs-privacy/
+Juan J. Caicedo: games & apps (https://jjcc1421.github.io/). Figs privacy policy: https://jjcc1421.github.io/figs/privacy/
