@@ -1,0 +1,1 @@
+var e=()=>Promise.reject(Error(`web`));export{e as createNativeAds};

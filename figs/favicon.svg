@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">FIGS Fourfold Puzzle mark</title>
+  <desc id="desc">Four rounded color cells around a large ivory letter F.</desc>
+  <g>
+    <path fill="#2FB8B3" d="M100 132c0-18 14-32 32-32h120v152H100Z"/>
+    <path fill="#F26B4A" d="M260 100h120c18 0 32 14 32 32v120H260Z"/>
+    <path fill="#F2B544" d="M100 260h152v152H132c-18 0-32-14-32-32Z"/>
+    <path fill="#70A96B" d="M260 260h152v120c0 18-14 32-32 32H260Z"/>
+  </g>
+  <path
+    fill="#FFFDF8"
+    stroke="#18333A"
+    stroke-width="8"
+    stroke-linejoin="round"
+    d="M196 156h124c13 0 24 11 24 24v18c0 13-11 24-24 24h-56v32h40c13 0 24 11 24 24v18c0 13-11 24-24 24h-40v52c0 13-11 24-24 24h-20c-13 0-24-11-24-24Z"
+  />
+</svg>

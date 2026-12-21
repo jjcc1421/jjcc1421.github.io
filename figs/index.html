@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#fff8ee" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./icons/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="icon" href="./icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <title>Figs</title>
+    <style>html,body{overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;background:#fff8ee;height:100%;margin:0;overflow:hidden}#page-scrim{z-index:0;opacity:0;pointer-events:none;background:#18333a;position:fixed;inset:0}#game{z-index:1;width:100%;height:calc(100% - var(--ad-slot-h,0px));position:relative}#ad-slot{z-index:1;height:var(--ad-slot-h,0px);pointer-events:none;background:#fff8ee;position:fixed;bottom:0;left:0;right:0;box-shadow:inset 0 1px #18333a1f}.ambient{z-index:0;pointer-events:none;display:none;position:fixed;inset:0;overflow:hidden}@media (min-aspect-ratio:4/5){.ambient{display:block}}.ambient i{display:block;position:absolute}.fig{border-radius:50%/58% 58% 42% 42%;width:34vmin;height:34vmin}.leaf{border-radius:0 100%;width:30vmin;height:15vmin}.a1{background:#2fb8b3;top:-6vmin;left:-8vmin;transform:rotate(-18deg)}.a2{background:#70a96b;bottom:8vmin;left:6vmin;transform:rotate(32deg)}.a3{background:#f26b4a;top:18vmin;right:-10vmin;transform:rotate(12deg)}.a4{background:#f2b544;bottom:-6vmin;right:4vmin;transform:rotate(-28deg)}.a5{background:#70a96b;top:38vmin;left:14vmin;transform:rotate(-40deg)}#safe-area-probe{visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);position:fixed}</style>
+    <script type="module" crossorigin src="./assets/index-DaF-G5zl.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/phaser-DKjYm9bz.js">
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <i class="fig a1"></i><i class="leaf a2"></i><i class="fig a3"></i><i class="fig a4"></i
+      ><i class="leaf a5"></i>
+    </div>
+    <div id="page-scrim" aria-hidden="true"></div>
+    <div id="game"></div>
+    <div id="ad-slot" aria-hidden="true"></div>
+    <div id="safe-area-probe"></div>
+  </body>
+</html>
